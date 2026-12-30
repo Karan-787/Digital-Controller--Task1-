@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,1,1,PASS,validation-log.txt
+T02,Missing or empty input,ERROR missing input_b,ERROR missing input_b,PASS,validation-log.txt
+T03,Constraint violation,ERROR invalid input_a=2,ERROR invalid input_a=2,PASS,validation-log.txt
+T04,Reset overrides enable (synthetic),0,0,PASS,validation-log.txt
